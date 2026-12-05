@@ -15,10 +15,10 @@ export default function PricingSection() {
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="inline-flex items-center gap-2 bg-green-500/10 rounded-full px-4 py-1 mb-6"
+          className="inline-flex items-center gap-2 bg-blue-500/10 rounded-full px-4 py-1 mb-6"
         >
-          <Star className="w-4 h-4 text-green-500" />
-          <span className="text-green-500 text-sm font-medium">Simple Pricing</span>
+          <Star className="w-4 h-4 text-blue-500" />
+          <span className="text-blue-500 text-sm font-medium">Simple Pricing</span>
         </motion.div>
 
         <motion.h2
@@ -50,7 +50,7 @@ export default function PricingSection() {
         >
           <button
             className={`px-6 py-2 rounded-full text-sm font-medium transition-all ${
-              !isAnnual ? "bg-green-500 text-black" : "text-zinc-400"
+              !isAnnual ? "bg-blue-500 text-black" : "text-zinc-400"
             }`}
             onClick={() => setIsAnnual(false)}
           >
@@ -58,7 +58,7 @@ export default function PricingSection() {
           </button>
           <button
             className={`px-6 py-2 rounded-full text-sm font-medium transition-all ${
-              isAnnual ? "bg-green-500 text-black" : "text-zinc-400"
+              isAnnual ? "bg-blue-500 text-black" : "text-zinc-400"
             }`}
             onClick={() => setIsAnnual(true)}
           >
@@ -149,7 +149,7 @@ function PricingCard({
     <motion.div
       className={`rounded-2xl overflow-hidden ${
         popular
-          ? "bg-gradient-to-b from-green-500/20 to-zinc-900 border-2 border-green-500/30 shadow-lg shadow-green-500/10"
+          ? "bg-gradient-to-b from-blue-500/20 to-zinc-900 border-2 border-blue-500/30 shadow-lg shadow-blue-500/10"
           : "bg-zinc-900 border border-zinc-800"
       }`}
       initial={{ opacity: 0, y: 20 }}
@@ -158,11 +158,11 @@ function PricingCard({
       transition={{ duration: 0.5, delay }}
       whileHover={{
         y: -10,
-        boxShadow: popular ? "0 20px 40px -20px rgba(34, 197, 94, 0.3)" : "0 20px 40px -20px rgba(0, 0, 0, 0.2)",
+        boxShadow: popular ? "0 20px 40px -20px rgba(76, 125, 255, 0.3)" : "0 20px 40px -20px rgba(0, 0, 0, 0.2)",
       }}
     >
       {popular && (
-        <div className="bg-green-500 text-black text-xs font-bold uppercase tracking-wider py-1 text-center">
+        <div className="bg-blue-500 text-black text-xs font-bold uppercase tracking-wider py-1 text-center">
           Most Popular
         </div>
       )}
@@ -178,7 +178,7 @@ function PricingCard({
 
         <button
           className={`w-full py-3 rounded-full font-medium mb-8 ${
-            popular ? "bg-green-500 hover:bg-green-600 text-black" : "bg-zinc-800 hover:bg-zinc-700 text-white"
+            popular ? "bg-blue-500 hover:bg-blue-600 text-black" : "bg-zinc-800 hover:bg-zinc-700 text-white"
           } transition-colors`}
         >
           {buttonText}
@@ -189,7 +189,7 @@ function PricingCard({
             <div key={index} className="flex items-start gap-3">
               <div
                 className={`w-5 h-5 rounded-full ${
-                  popular ? "bg-green-500 text-black" : "bg-green-500/20 text-green-500"
+                  popular ? "bg-blue-500 text-black" : "bg-blue-500/20 text-blue-500"
                 } flex items-center justify-center flex-shrink-0 mt-0.5`}
               >
                 <Check className="w-3 h-3" />

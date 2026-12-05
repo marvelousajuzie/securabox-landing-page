@@ -60,10 +60,10 @@ export default function TestimonialsSection() {
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="inline-flex items-center gap-2 bg-green-500/10 rounded-full px-4 py-1 mb-6"
+          className="inline-flex items-center gap-2 bg-blue-500/10 rounded-full px-4 py-1 mb-6"
         >
-          <Quote className="w-4 h-4 text-green-500" />
-          <span className="text-green-500 text-sm font-medium">Testimonials</span>
+          <Quote className="w-4 h-4 text-blue-500" />
+          <span className="text-blue-500 text-sm font-medium">Testimonials</span>
         </motion.div>
 
         <motion.h2
@@ -108,7 +108,7 @@ export default function TestimonialsSection() {
             >
               <div className="flex flex-col md:flex-row items-center md:items-start gap-8">
                 <div className="flex-shrink-0">
-                  <div className="w-20 h-20 rounded-full overflow-hidden border-2 border-green-500/30">
+                  <div className="w-20 h-20 rounded-full overflow-hidden border-2 border-blue-500/30">
          
                   </div>
                 </div>
@@ -119,16 +119,16 @@ export default function TestimonialsSection() {
                       <Star
                         key={i}
                         className={`w-5 h-5 ${
-                          i < testimonials[currentIndex].rating ? "text-green-500 fill-green-500" : "text-zinc-600"
+                          i < testimonials[currentIndex].rating ? "text-blue-500 fill-blue-500" : "text-zinc-600"
                         }`}
                       />
                     ))}
                   </div>
 
                   <blockquote className="text-xl md:text-2xl font-medium mb-6 relative">
-                    <span className="absolute -top-6 -left-2 text-green-500/20 text-6xl">"</span>
+                    <span className="absolute -top-6 -left-2 text-blue-500/20 text-6xl">"</span>
                     {testimonials[currentIndex].quote}
-                    <span className="absolute -bottom-10 -right-2 text-green-500/20 text-6xl">"</span>
+                    <span className="absolute -bottom-10 -right-2 text-blue-500/20 text-6xl">"</span>
                   </blockquote>
 
                   <div>
@@ -151,7 +151,7 @@ export default function TestimonialsSection() {
                 setAutoplay(false)
                 setCurrentIndex(index)
               }}
-              className={`w-3 h-3 rounded-full mx-1 ${index === currentIndex ? "bg-green-500" : "bg-zinc-700"}`}
+              className={`w-3 h-3 rounded-full mx-1 ${index === currentIndex ? "bg-blue-500" : "bg-zinc-700"}`}
             />
           ))}
         </div>

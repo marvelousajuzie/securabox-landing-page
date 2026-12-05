@@ -12,7 +12,7 @@ import Footer from "@/components/footer"
 
 export default function Home() {
   return (
-    <main className="min-h-screen bg-black text-white overflow-hidden">
+    <main className="min-h-screen bg-[#070a12] text-white overflow-hidden">
       <div className="mx-auto px-4 sm:px-6 lg:px-8">
         <Navbar />
         <HeroSection />

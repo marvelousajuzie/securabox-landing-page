@@ -51,7 +51,7 @@ export default function ComingSoon() {
     <main className="min-h-screen bg-black text-white flex flex-col">
       <div className="container mx-auto px-4 py-8 flex-grow flex flex-col">
         <div className="mb-8">
-          <Link href="/" className="inline-flex items-center text-zinc-400 hover:text-green-500 transition-colors">
+          <Link href="/" className="inline-flex items-center text-zinc-400 hover:text-blue-500 transition-colors">
             <ChevronLeft className="w-4 h-4 mr-2" />
             Back to home
           </Link>
@@ -65,7 +65,7 @@ export default function ComingSoon() {
               transition={{ duration: 0.5 }}
               className="flex items-center justify-center mb-6"
             >
-              <Image src={"./logo.png"} height={200} width={200} className="h-24 w-auto" alt="securabox" />
+              <Image src={"./logo.png"} height={200} width={200} className="h-24 w-auto hue-rotate-[74deg] saturate-150" alt="securabox" />
         
             </motion.div>
 
@@ -107,23 +107,23 @@ export default function ComingSoon() {
               transition={{ duration: 0.5, delay: 0.5 }}
               className="max-w-md mx-auto"
             >
-              <div className="inline-flex items-center gap-2 bg-green-500/10 rounded-full px-4 py-1 mb-6">
-                <Bell className="w-4 h-4 text-green-500" />
-                <span className="text-green-500 text-sm font-medium">Get Notified</span>
+              <div className="inline-flex items-center gap-2 bg-blue-500/10 rounded-full px-4 py-1 mb-6">
+                <Bell className="w-4 h-4 text-blue-500" />
+                <span className="text-blue-500 text-sm font-medium">Get Notified</span>
               </div>
 
               <form onSubmit={handleSubmit} className="flex w-full relative">
                 <input
                   type="email"
                   placeholder="name@email.com"
-                  className="w-full px-6 py-4 rounded-full bg-gradient-to-r from-zinc-900 to-zinc-800 border border-zinc-700 text-white focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent shadow-lg shadow-zinc-900/50 transition-all duration-300"
+                  className="w-full px-6 py-4 rounded-full bg-gradient-to-r from-zinc-900 to-zinc-800 border border-zinc-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent shadow-lg shadow-zinc-900/50 transition-all duration-300"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   required
                 />
                 <button
                   type="submit"
-                  className="absolute right-1 top-1 bottom-1 px-6 bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-600 hover:to-emerald-700 text-black font-medium rounded-full transition-all duration-300 flex items-center gap-2 group"
+                  className="absolute right-1 top-1 bottom-1 px-6 bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-black font-medium rounded-full transition-all duration-300 flex items-center gap-2 group"
                 >
                   Notify me
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform duration-300" />
@@ -145,7 +145,7 @@ export default function ComingSoon() {
 function CountdownItem({ value, label }: { value: number; label: string }) {
   return (
     <div className="bg-zinc-900/80 border border-zinc-800 rounded-xl p-4 backdrop-blur-sm">
-      <div className="text-3xl md:text-4xl font-bold text-green-500">{value.toString().padStart(2, "0")}</div>
+      <div className="text-3xl md:text-4xl font-bold text-blue-500">{value.toString().padStart(2, "0")}</div>
       <div className="text-zinc-400 text-sm">{label}</div>
     </div>
   )

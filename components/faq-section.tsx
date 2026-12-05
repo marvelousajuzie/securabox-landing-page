@@ -71,7 +71,7 @@ function FaqItem({ question, answer, index }: { question: string; answer: string
       <button className="flex justify-between items-center w-full text-left" onClick={() => setIsOpen(!isOpen)}>
         <h3 className="text-xl font-medium">{question}</h3>
         <motion.div animate={{ rotate: isOpen ? 180 : 0 }} transition={{ duration: 0.3 }}>
-          <ChevronDown className="w-5 h-5 text-green-500" />
+          <ChevronDown className="w-5 h-5 text-blue-500" />
         </motion.div>
       </button>
 

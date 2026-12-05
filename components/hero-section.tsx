@@ -57,7 +57,7 @@ export default function HeroSection() {
       <section className="pt-40 pb-20 flex flex-col items-center justify-center text-center relative overflow-hidden">
         {/* Background glow effect */}
         <motion.div
-          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] rounded-full bg-gradient-to-br from-green-500/10 via-emerald-500/5 to-transparent blur-3xl z-[-1]"
+          className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] rounded-full bg-gradient-to-br from-blue-500/10 via-blue-500/5 to-transparent blur-3xl z-[-1]"
           variants={glowVariants}
           initial="initial"
           animate="animate"
@@ -68,7 +68,7 @@ export default function HeroSection() {
           {[...Array(8)].map((_, i) => (
             <motion.div
               key={i}
-              className="absolute w-2 h-2 rounded-full bg-green-500/30"
+              className="absolute w-2 h-2 rounded-full bg-blue-500/30"
               style={{
                 top: `${Math.random() * 100}%`,
                 left: `${Math.random() * 100}%`,
@@ -97,12 +97,12 @@ export default function HeroSection() {
         >
           {/* Hero badge */}
           <motion.div
-            className="mb-6 flex items-center gap-2 bg-gradient-to-r from-green-500/20 to-emerald-500/10 rounded-full px-5 py-2 backdrop-blur-sm border border-green-500/10"
+            className="mb-6 flex items-center gap-2 bg-gradient-to-r from-blue-500/20 to-blue-500/10 rounded-full px-5 py-2 backdrop-blur-sm border border-blue-500/10"
             variants={textVariants}
             custom={0}
           >
-            <Logo size={16} className="text-green-500" />
-            <span className="text-sm font-medium text-green-400">Next-Gen Security Solution</span>
+            <Logo size={16} className="text-blue-500" />
+            <span className="text-sm font-medium text-blue-400">Next-Gen Security Solution</span>
           </motion.div>
 
           {/* Main headline */}
@@ -115,7 +115,7 @@ export default function HeroSection() {
             <span className="relative inline-block">
               <span className="relative z-10">life</span>
               <motion.span
-                className="absolute -bottom-2 left-0 right-0 h-3 bg-gradient-to-r from-green-500/40 to-emerald-500/40 rounded-full blur-sm z-0"
+                className="absolute -bottom-2 left-0 right-0 h-3 bg-gradient-to-r from-blue-500/40 to-blue-500/40 rounded-full blur-sm z-0"
                 initial={{ width: 0 }}
                 animate={{ width: "100%" }}
                 transition={{ delay: 1.2, duration: 0.8 }}
@@ -125,7 +125,7 @@ export default function HeroSection() {
 
           {/* Subheadline */}
           <motion.h2
-            className="text-5xl md:text-6xl font-bold mb-10 bg-clip-text text-transparent bg-gradient-to-r from-green-400 to-emerald-600"
+            className="text-5xl md:text-6xl font-bold mb-10 bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-blue-600"
             variants={textVariants}
             custom={2}
           >
@@ -152,14 +152,14 @@ export default function HeroSection() {
             <input
               type="email"
               placeholder="name@email.com"
-              className="w-full px-6 py-4 rounded-full bg-gradient-to-r from-zinc-900 to-zinc-800 border border-zinc-700 text-white focus:outline-none focus:ring-2 focus:ring-green-500 focus:border-transparent shadow-lg shadow-zinc-900/50 transition-all duration-300"
+              className="w-full px-6 py-4 rounded-full bg-gradient-to-r from-zinc-900 to-zinc-800 border border-zinc-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent shadow-lg shadow-zinc-900/50 transition-all duration-300"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               required
             />
             <button
               type="submit"
-              className="absolute right-1 top-1 bottom-1 px-6 bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-600 hover:to-emerald-700 text-black font-medium rounded-full transition-all duration-300 flex items-center gap-2 group"
+              className="absolute right-1 top-1 bottom-1 px-6 bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-black font-medium rounded-full transition-all duration-300 flex items-center gap-2 group"
             >
               Get notified
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform duration-300" />

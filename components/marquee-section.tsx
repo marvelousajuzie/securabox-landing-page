@@ -89,14 +89,14 @@ export default function MarqueeSection() {
 function MarqueeItem({ icon, label }: { icon: React.ReactNode; label: string }) {
   return (
     <motion.div
-      className="inline-flex items-center gap-3 py-2 px-6 bg-gradient-to-br from-zinc-900 via-zinc-800/30 to-zinc-900 backdrop-blur-sm rounded-lg border border-zinc-800/50 hover:border-green-500/30 hover:from-zinc-900 hover:to-zinc-900/80 transition-all duration-300 group"
+      className="inline-flex items-center gap-3 py-2 px-6 bg-gradient-to-br from-zinc-900 via-zinc-800/30 to-zinc-900 backdrop-blur-sm rounded-lg border border-zinc-800/50 hover:border-blue-500/30 hover:from-zinc-900 hover:to-zinc-900/80 transition-all duration-300 group"
       whileHover={{
         y: -5,
         scale: 1.05,
         transition: { duration: 0.2 },
       }}
     >
-      <div className="text-green-500 group-hover:text-green-400 transition-colors duration-300">{icon}</div>
+      <div className="text-blue-500 group-hover:text-blue-400 transition-colors duration-300">{icon}</div>
       <span className="font-medium text-zinc-300 group-hover:text-white transition-colors duration-300">{label}</span>
     </motion.div>
   )

@@ -3,12 +3,12 @@
 @tailwind utilities;
 
 body {
-  background-color: black;
+  background-color: #070a12;
   color: white;
 }
 
 ::selection {
-  background-color: rgba(34, 197, 94, 0.2);
+  background-color: rgba(76, 125, 255, 0.24);
 }
 
 @layer utilities {
@@ -17,13 +17,13 @@ body {
   }
 
   .bg-grid-pattern {
-    background-image: linear-gradient(to right, rgba(34, 197, 94, 0.1) 1px, transparent 1px),
-      linear-gradient(to bottom, rgba(34, 197, 94, 0.1) 1px, transparent 1px);
+    background-image: linear-gradient(to right, rgba(76, 125, 255, 0.1) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(76, 125, 255, 0.1) 1px, transparent 1px);
     background-size: 20px 20px;
   }
 
   .text-gradient {
-    background: linear-gradient(to right, #22c55e, #10b981);
+    background: linear-gradient(to right, #4C7DFF, #4C7DFF);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
   }
@@ -36,7 +36,7 @@ body {
     content: "";
     position: absolute;
     inset: 0;
-    background: radial-gradient(circle at center, rgba(34, 197, 94, 0.15), transparent 70%);
+    background: radial-gradient(circle at center, rgba(76, 125, 255, 0.15), transparent 70%);
     z-index: -1;
   }
 
@@ -61,7 +61,7 @@ body {
     inset: 0;
     padding: 1px;
     border-radius: 0.5rem;
-    background: linear-gradient(to right, #22c55e, #10b981);
+    background: linear-gradient(to right, #4C7DFF, #4C7DFF);
     -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     -webkit-mask-composite: xor;
     mask-composite: exclude;
@@ -71,13 +71,13 @@ body {
 
 @layer base {
   :root {
-    --background: 0 0% 0%;
+    --background: 225 29% 5%;
     --foreground: 0 0% 100%;
     --card: 0 0% 3.9%;
     --card-foreground: 0 0% 98%;
     --popover: 0 0% 3.9%;
     --popover-foreground: 0 0% 98%;
-    --primary: 142 69% 58%;
+    --primary: 222 100% 65%;
     --primary-foreground: 0 0% 9%;
     --secondary: 0 0% 14.9%;
     --secondary-foreground: 0 0% 98%;
@@ -89,7 +89,7 @@ body {
     --destructive-foreground: 0 0% 98%;
     --border: 0 0% 14.9%;
     --input: 0 0% 14.9%;
-    --ring: 142 69% 58%;
+    --ring: 222 100% 65%;
     --radius: 0.5rem;
   }
 }
@@ -156,7 +156,7 @@ body {
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #22c55e;
+  background: #4C7DFF;
 }
 
 /* Marquee animations */
@@ -197,7 +197,7 @@ body {
 }
 
 .animate-shimmer {
-  background: linear-gradient(90deg, rgba(34, 197, 94, 0.0) 25%, rgba(34, 197, 94, 0.2) 50%, rgba(34, 197, 94, 0.0) 75%);
+  background: linear-gradient(90deg, rgba(76, 125, 255, 0) 25%, rgba(76, 125, 255, 0.2) 50%, rgba(76, 125, 255, 0) 75%);
   background-size: 200% 100%;
   animation: shimmer 3s infinite;
 }

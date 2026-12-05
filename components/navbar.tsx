@@ -35,7 +35,7 @@ export default function Navbar() {
     <>
       <motion.nav
         className={`fixed top-0 left-0 right-0 z-40 py-4 md:py-6 transition-all duration-300 ${
-          scrolled ? "bg-black/90 backdrop-blur-md shadow-lg shadow-green-500/5" : "bg-transparent"
+          scrolled ? "bg-black/90 backdrop-blur-md shadow-lg shadow-blue-500/5" : "bg-transparent"
         }`}
         initial={{ opacity: 0, y: -20 }}
         animate={{ opacity: 1, y: 0 }}
@@ -47,8 +47,8 @@ export default function Navbar() {
             whileHover={{ scale: 1.05 }}
             transition={{ type: "spring", stiffness: 400, damping: 10 }}
           >
-            <Image src={"./logo.png"} height={200} width={200} className="h-24 w-auto" alt="securabox" />
-            {/* <Logo size={40} className="text-green-500" /> */}
+            <Image src={"./logo.png"} height={200} width={200} className="h-24 w-auto hue-rotate-[74deg] saturate-150" alt="securabox" />
+            {/* <Logo size={40} className="text-blue-500" /> */}
             <span className="ml-2 text-xl font-bold">SecuraBox</span>
           </motion.div>
 
@@ -71,7 +71,7 @@ export default function Navbar() {
                 href="https://drive.google.com/file/d/10YwZ4Q7oJPExSFB1MFLBcEWEPHfTMgXl/view?usp=sharing"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-black bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-600 hover:to-emerald-700 px-6 py-2 rounded-full transition-colors duration-300 font-medium"
+                className="text-black bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 px-6 py-2 rounded-full transition-colors duration-300 font-medium"
               >
                 Download APK
               </motion.a>
@@ -83,7 +83,7 @@ export default function Navbar() {
               onClick={() => setMobileMenuOpen(true)}
               whileTap={{ scale: 0.9 }}
             >
-              <Menu className="w-5 h-5 text-green-500" />
+              <Menu className="w-5 h-5 text-blue-500" />
             </motion.button>
           </div>
         </div>
@@ -100,12 +100,12 @@ function NavItem({ label, sectionId, onClick }: { label: string; sectionId: stri
     <li>
       <motion.button
         onClick={() => onClick(sectionId)}
-        className="text-gray-300 hover:text-green-500 transition relative group"
+        className="text-gray-300 hover:text-blue-500 transition relative group"
         whileHover={{ scale: 1.05 }}
         transition={{ type: "spring", stiffness: 400, damping: 10 }}
       >
         {label}
-        <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-green-500 group-hover:w-full transition-all duration-300"></span>
+        <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-500 group-hover:w-full transition-all duration-300"></span>
       </motion.button>
     </li>
   )

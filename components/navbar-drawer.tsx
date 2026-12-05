@@ -57,7 +57,7 @@ export default function NavDrawer({ isOpen, onClose, onNavigate }: NavDrawerProp
             {/* Header */}
             <div className="p-4 border-b border-zinc-800 flex items-center justify-between">
               <div className="flex items-center">
-                <Logo size={32} className="text-green-500" />
+                <Logo size={32} className="text-blue-500" />
                 <span className="ml-2 text-xl font-bold">SecuraBox</span>
               </div>
               <motion.button
@@ -65,7 +65,7 @@ export default function NavDrawer({ isOpen, onClose, onNavigate }: NavDrawerProp
                 onClick={onClose}
                 whileTap={{ scale: 0.9 }}
               >
-                <X className="w-5 h-5 text-green-500" />
+                <X className="w-5 h-5 text-blue-500" />
               </motion.button>
             </div>
 
@@ -86,14 +86,14 @@ export default function NavDrawer({ isOpen, onClose, onNavigate }: NavDrawerProp
                     whileHover={{ x: 5 }}
                   >
                     <div>
-                      <div className="text-lg font-medium group-hover:text-green-500 transition-colors">
+                      <div className="text-lg font-medium group-hover:text-blue-500 transition-colors">
                         {item.label}
                       </div>
                       <div className="text-sm text-zinc-400 group-hover:text-zinc-300 transition-colors">
                         {item.description}
                       </div>
                     </div>
-                    <ChevronRight className="w-5 h-5 text-zinc-500 group-hover:text-green-500 transition-colors" />
+                    <ChevronRight className="w-5 h-5 text-zinc-500 group-hover:text-blue-500 transition-colors" />
                   </motion.button>
                 ))}
               </div>
@@ -102,7 +102,7 @@ export default function NavDrawer({ isOpen, onClose, onNavigate }: NavDrawerProp
             {/* Footer */}
             <div className="p-6 border-t border-zinc-800">
               <motion.button
-                className="w-full py-4 rounded-xl bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-600 hover:to-emerald-700 text-black font-medium transition-colors flex items-center justify-center gap-2 group"
+                className="w-full py-4 rounded-xl bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-black font-medium transition-colors flex items-center justify-center gap-2 group"
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
               >

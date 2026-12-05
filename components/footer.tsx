@@ -19,7 +19,7 @@ export default function Footer() {
           className="col-span-1 md:col-span-2"
         >
           <div className="flex items-center gap-2 mb-4">
-          <Image src={"./logo.png"} height={200} width={200} className="h-24 w-auto" alt="securabox" />
+          <Image src={"./logo.png"} height={200} width={200} className="h-24 w-auto hue-rotate-[74deg] saturate-150" alt="securabox" />
             <span className="text-xl font-bold">SecuraBox</span>
           </div>
           <p className="text-zinc-400 mb-6 max-w-md">
@@ -78,7 +78,7 @@ function SocialIcon({ icon }: { icon: React.ReactNode }) {
   return (
     <motion.a
       href="#"
-      className="w-10 h-10 rounded-full bg-zinc-900 flex items-center justify-center text-zinc-400 hover:bg-green-500/20 hover:text-green-500 transition-colors"
+      className="w-10 h-10 rounded-full bg-zinc-900 flex items-center justify-center text-zinc-400 hover:bg-blue-500/20 hover:text-blue-500 transition-colors"
       whileHover={{ scale: 1.1 }}
       whileTap={{ scale: 0.95 }}
     >
@@ -95,7 +95,7 @@ function FooterLink({ href, label }: { href: string; label: string }) {
   if (isAnchorLink) {
     return (
       <li>
-        <a href={href} className="text-zinc-400 hover:text-green-500 transition-colors">
+        <a href={href} className="text-zinc-400 hover:text-blue-500 transition-colors">
           {label}
         </a>
       </li>
@@ -104,7 +104,7 @@ function FooterLink({ href, label }: { href: string; label: string }) {
 
   return (
     <li>
-      <Link href={href} className="text-zinc-400 hover:text-green-500 transition-colors">
+      <Link href={href} className="text-zinc-400 hover:text-blue-500 transition-colors">
         {label}
       </Link>
     </li>

@@ -46,9 +46,9 @@ module.exports = {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
-        green: {
-          500: "#22c55e",
-          600: "#16a34a",
+        blue: {
+          500: "#4C7DFF",
+          600: "#3B6FE8",
         },
       },
       borderRadius: {

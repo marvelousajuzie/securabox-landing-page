@@ -21,8 +21,8 @@ export default function AiFeatures() {
     <section id="glimpse" ref={containerRef} className="py-28 relative">
       {/* Background elements */}
       <div className="absolute inset-0 z-0">
-        <div className="absolute top-1/4 right-1/4 w-[300px] h-[300px] rounded-full bg-green-500/5 blur-3xl"></div>
-        <div className="absolute bottom-1/3 left-1/3 w-[400px] h-[400px] rounded-full bg-emerald-500/5 blur-3xl"></div>
+        <div className="absolute top-1/4 right-1/4 w-[300px] h-[300px] rounded-full bg-blue-500/5 blur-3xl"></div>
+        <div className="absolute bottom-1/3 left-1/3 w-[400px] h-[400px] rounded-full bg-blue-500/5 blur-3xl"></div>
       </div>
 
       <div className="text-center mb-20 relative z-10">
@@ -32,10 +32,10 @@ export default function AiFeatures() {
           variants={{
             visible: { opacity: 1, scale: 1, transition: { duration: 0.8 } },
           }}
-          className="inline-flex items-center gap-2 bg-gradient-to-r from-green-500/20 to-emerald-500/10 rounded-full px-5 py-2 backdrop-blur-sm border border-green-500/10 mb-6"
+          className="inline-flex items-center gap-2 bg-gradient-to-r from-blue-500/20 to-blue-500/10 rounded-full px-5 py-2 backdrop-blur-sm border border-blue-500/10 mb-6"
         >
-          <Sparkles className="w-4 h-4 text-green-500" />
-          <span className="text-green-400 text-sm font-medium">Smart & Secure</span>
+          <Sparkles className="w-4 h-4 text-blue-500" />
+          <span className="text-blue-400 text-sm font-medium">Smart & Secure</span>
         </motion.div>
 
         <motion.h2
@@ -109,19 +109,19 @@ function FeatureCard({
         },
       }}
     >
-      <div className="absolute inset-0 bg-gradient-to-br from-green-500/10 via-green-500/5 to-transparent rounded-2xl"></div>
+      <div className="absolute inset-0 bg-gradient-to-br from-blue-500/10 via-blue-500/5 to-transparent rounded-2xl"></div>
       <div className="absolute inset-0 bg-zinc-900/30 backdrop-blur-sm rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
-      <div className="border border-green-500/20 group-hover:border-green-500/40 rounded-2xl p-8 transition-all duration-300 relative overflow-hidden bg-zinc-900/50 backdrop-blur-sm">
-        <div className="absolute inset-0 bg-gradient-to-br from-green-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+      <div className="border border-blue-500/20 group-hover:border-blue-500/40 rounded-2xl p-8 transition-all duration-300 relative overflow-hidden bg-zinc-900/50 backdrop-blur-sm">
+        <div className="absolute inset-0 bg-gradient-to-br from-blue-500/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
 
-        <div className="w-14 h-14 rounded-full bg-gradient-to-br from-green-500/20 to-transparent flex items-center justify-center mb-6 relative group-hover:scale-110 transition-transform duration-300">
+        <div className="w-14 h-14 rounded-full bg-gradient-to-br from-blue-500/20 to-transparent flex items-center justify-center mb-6 relative group-hover:scale-110 transition-transform duration-300">
           <div className="absolute inset-0 rounded-full animate-pulse-slow"></div>
-          <div className="relative text-green-500 group-hover:text-green-400 transition-colors duration-300">
+          <div className="relative text-blue-500 group-hover:text-blue-400 transition-colors duration-300">
             {icon}
           </div>
         </div>
 
-        <h3 className="text-xl font-semibold mb-3 text-white group-hover:text-green-400 transition-colors duration-300">
+        <h3 className="text-xl font-semibold mb-3 text-white group-hover:text-blue-400 transition-colors duration-300">
           {title}
         </h3>
         <p className="text-zinc-400 text-sm leading-relaxed group-hover:text-zinc-300 transition-colors duration-300">
@@ -129,7 +129,7 @@ function FeatureCard({
         </p>
 
         <div className="absolute bottom-8 right-8 opacity-0 group-hover:opacity-100 transition-all duration-300 transform translate-y-4 group-hover:translate-y-0">
-          <div className="bg-gradient-to-r from-green-500 to-emerald-600 text-black rounded-full p-2">
+          <div className="bg-gradient-to-r from-blue-500 to-blue-600 text-black rounded-full p-2">
             <ArrowUpRight className="w-4 h-4" />
           </div>
         </div>

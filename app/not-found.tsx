@@ -19,12 +19,12 @@ export default function NotFound() {
             >
               <div className="relative">
                 <Logo size={64} className="text-zinc-700" />
-                <AlertTriangle className="w-8 h-8 text-green-500 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2" />
+                <AlertTriangle className="w-8 h-8 text-blue-500 absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2" />
               </div>
             </motion.div>
 
             <motion.h1
-              className="text-6xl md:text-8xl font-bold mb-6 bg-clip-text text-transparent bg-gradient-to-r from-green-500 via-green-400 to-zinc-500"
+              className="text-6xl md:text-8xl font-bold mb-6 bg-clip-text text-transparent bg-gradient-to-r from-blue-500 via-blue-400 to-zinc-500"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.2 }}
@@ -58,7 +58,7 @@ export default function NotFound() {
             >
               <Link
                 href="/"
-                className="bg-gradient-to-r from-green-500 to-emerald-600 hover:from-green-600 hover:to-emerald-700 text-black font-medium px-8 py-3 rounded-full flex items-center justify-center gap-2 transition-colors"
+                className="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-black font-medium px-8 py-3 rounded-full flex items-center justify-center gap-2 transition-colors"
               >
                 <Home className="w-5 h-5" />
                 Back to Home
@@ -75,7 +75,7 @@ export default function NotFound() {
             {/* Glitch effect */}
             <div className="relative mt-16">
               <motion.div
-                className="absolute top-0 left-1/2 transform -translate-x-1/2 w-px h-20 bg-gradient-to-b from-green-500/0 via-green-500/50 to-green-500/0"
+                className="absolute top-0 left-1/2 transform -translate-x-1/2 w-px h-20 bg-gradient-to-b from-blue-500/0 via-blue-500/50 to-blue-500/0"
                 animate={{
                   height: ["0%", "100%", "0%"],
                   opacity: [0, 1, 0],
@@ -87,7 +87,7 @@ export default function NotFound() {
                 }}
               />
               <motion.div
-                className="absolute top-1/2 left-0 transform -translate-y-1/2 w-full h-px bg-gradient-to-r from-green-500/0 via-green-500/50 to-green-500/0"
+                className="absolute top-1/2 left-0 transform -translate-y-1/2 w-full h-px bg-gradient-to-r from-blue-500/0 via-blue-500/50 to-blue-500/0"
                 animate={{
                   width: ["0%", "100%", "0%"],
                   opacity: [0, 1, 0],
