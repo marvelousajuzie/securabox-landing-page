@@ -43,7 +43,7 @@ export default function FaqSection() {
         transition={{ duration: 0.5 }}
       >
         <h2 className="text-3xl md:text-4xl font-bold mb-4">Frequently Asked Questions</h2>
-        <p className="text-zinc-400 max-w-2xl mx-auto">
+        <p className="text-[#718A84] max-w-2xl mx-auto">
           Everything you need to know about SecuraBox and how it can protect your digital life.
         </p>
       </motion.div>
@@ -62,7 +62,7 @@ function FaqItem({ question, answer, index }: { question: string; answer: string
 
   return (
     <motion.div
-      className="border-b border-zinc-800 py-6"
+      className="border-b border-[#DCEAE6] py-6"
       initial={{ opacity: 0, y: 20 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true }}
@@ -71,7 +71,7 @@ function FaqItem({ question, answer, index }: { question: string; answer: string
       <button className="flex justify-between items-center w-full text-left" onClick={() => setIsOpen(!isOpen)}>
         <h3 className="text-xl font-medium">{question}</h3>
         <motion.div animate={{ rotate: isOpen ? 180 : 0 }} transition={{ duration: 0.3 }}>
-          <ChevronDown className="w-5 h-5 text-blue-500" />
+          <ChevronDown className="w-5 h-5 text-[#0F766E]" />
         </motion.div>
       </button>
 
@@ -84,7 +84,7 @@ function FaqItem({ question, answer, index }: { question: string; answer: string
             transition={{ duration: 0.3 }}
             className="overflow-hidden"
           >
-            <p className="pt-4 text-zinc-400">{answer}</p>
+            <p className="pt-4 text-[#718A84]">{answer}</p>
           </motion.div>
         )}
       </AnimatePresence>

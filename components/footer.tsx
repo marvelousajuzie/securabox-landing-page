@@ -3,13 +3,12 @@
 import type React from "react"
 
 import { motion } from "framer-motion"
-import { Github, Instagram, Linkedin, Twitter } from "lucide-react"
-import Image from "next/image"
+import { Github, Instagram, Linkedin, ShieldCheck, Twitter } from "lucide-react"
 import Link from "next/link"
 
 export default function Footer() {
   return (
-    <footer className="py-16 border-t border-zinc-800">
+    <footer className="py-16 border-t border-[#DCEAE6]">
       <div className="grid grid-cols-1 md:grid-cols-4 gap-10">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -18,11 +17,13 @@ export default function Footer() {
           transition={{ duration: 0.5 }}
           className="col-span-1 md:col-span-2"
         >
-          <div className="flex items-center gap-2 mb-4">
-          <Image src={"./logo.png"} height={200} width={200} className="h-24 w-auto hue-rotate-[74deg] saturate-150" alt="securabox" />
-            <span className="text-xl font-bold">SecuraBox</span>
+          <div className="flex items-center gap-2.5 mb-4">
+            <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[#E6F4F1] text-[#0F766E]">
+              <ShieldCheck className="h-6 w-6" />
+            </span>
+            <span className="text-xl font-bold tracking-tight text-[#103A34]">SecuraBOX</span>
           </div>
-          <p className="text-zinc-400 mb-6 max-w-md">
+          <p className="text-[#718A84] mb-6 max-w-md">
             Secure your digital life with AI-powered protection. Store passwords, credentials, and sensitive information
             with military-grade encryption.
           </p>
@@ -67,7 +68,7 @@ export default function Footer() {
         </motion.div>
       </div>
 
-      <div className="mt-16 pt-8 border-t border-zinc-800 text-center text-zinc-500 text-sm">
+      <div className="mt-16 pt-8 border-t border-[#DCEAE6] text-center text-[#718A84] text-sm">
         <p>© {new Date().getFullYear()} SecuraBox. All rights reserved.</p>
       </div>
     </footer>
@@ -78,7 +79,7 @@ function SocialIcon({ icon }: { icon: React.ReactNode }) {
   return (
     <motion.a
       href="#"
-      className="w-10 h-10 rounded-full bg-zinc-900 flex items-center justify-center text-zinc-400 hover:bg-blue-500/20 hover:text-blue-500 transition-colors"
+      className="w-10 h-10 rounded-full bg-white flex items-center justify-center text-[#718A84] hover:bg-teal-700/10 hover:text-[#0F766E] transition-colors"
       whileHover={{ scale: 1.1 }}
       whileTap={{ scale: 0.95 }}
     >
@@ -95,7 +96,7 @@ function FooterLink({ href, label }: { href: string; label: string }) {
   if (isAnchorLink) {
     return (
       <li>
-        <a href={href} className="text-zinc-400 hover:text-blue-500 transition-colors">
+        <a href={href} className="text-[#718A84] hover:text-[#0F766E] transition-colors">
           {label}
         </a>
       </li>
@@ -104,7 +105,7 @@ function FooterLink({ href, label }: { href: string; label: string }) {
 
   return (
     <li>
-      <Link href={href} className="text-zinc-400 hover:text-blue-500 transition-colors">
+      <Link href={href} className="text-[#718A84] hover:text-[#0F766E] transition-colors">
         {label}
       </Link>
     </li>

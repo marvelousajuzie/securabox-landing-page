@@ -60,10 +60,10 @@ export default function TestimonialsSection() {
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="inline-flex items-center gap-2 bg-blue-500/10 rounded-full px-4 py-1 mb-6"
+          className="inline-flex items-center gap-2 bg-teal-700/5 rounded-full px-4 py-1 mb-6"
         >
-          <Quote className="w-4 h-4 text-blue-500" />
-          <span className="text-blue-500 text-sm font-medium">Testimonials</span>
+          <Quote className="w-4 h-4 text-[#0F766E]" />
+          <span className="text-[#0F766E] text-sm font-medium">Testimonials</span>
         </motion.div>
 
         <motion.h2
@@ -81,7 +81,7 @@ export default function TestimonialsSection() {
         <div className="absolute top-1/2 left-4 transform -translate-y-1/2 z-10">
           <button
             onClick={handlePrev}
-            className="w-10 h-10 rounded-full bg-zinc-900 border border-zinc-800 flex items-center justify-center text-white hover:bg-zinc-800 transition-colors"
+            className="w-10 h-10 rounded-full bg-white border border-[#DCEAE6] flex items-center justify-center text-[#103A34] hover:bg-[#E6F4F1] transition-colors"
           >
             <ChevronLeft className="w-5 h-5" />
           </button>
@@ -90,7 +90,7 @@ export default function TestimonialsSection() {
         <div className="absolute top-1/2 right-4 transform -translate-y-1/2 z-10">
           <button
             onClick={handleNext}
-            className="w-10 h-10 rounded-full bg-zinc-900 border border-zinc-800 flex items-center justify-center text-white hover:bg-zinc-800 transition-colors"
+            className="w-10 h-10 rounded-full bg-white border border-[#DCEAE6] flex items-center justify-center text-[#103A34] hover:bg-[#E6F4F1] transition-colors"
           >
             <ChevronRight className="w-5 h-5" />
           </button>
@@ -104,11 +104,11 @@ export default function TestimonialsSection() {
               animate={{ opacity: 1, x: 0 }}
               exit={{ opacity: 0, x: -100 }}
               transition={{ duration: 0.5 }}
-              className="bg-zinc-900 border border-zinc-800 rounded-2xl p-8 md:p-12"
+              className="bg-white border border-[#DCEAE6] rounded-2xl p-8 md:p-12"
             >
               <div className="flex flex-col md:flex-row items-center md:items-start gap-8">
                 <div className="flex-shrink-0">
-                  <div className="w-20 h-20 rounded-full overflow-hidden border-2 border-blue-500/30">
+                  <div className="w-20 h-20 rounded-full overflow-hidden border-2 border-teal-700/20">
          
                   </div>
                 </div>
@@ -119,21 +119,21 @@ export default function TestimonialsSection() {
                       <Star
                         key={i}
                         className={`w-5 h-5 ${
-                          i < testimonials[currentIndex].rating ? "text-blue-500 fill-blue-500" : "text-zinc-600"
+                          i < testimonials[currentIndex].rating ? "text-[#0F766E] fill-teal-700" : "text-[#536F6A]"
                         }`}
                       />
                     ))}
                   </div>
 
                   <blockquote className="text-xl md:text-2xl font-medium mb-6 relative">
-                    <span className="absolute -top-6 -left-2 text-blue-500/20 text-6xl">"</span>
+                    <span className="absolute -top-6 -left-2 text-teal-700/20 text-6xl">"</span>
                     {testimonials[currentIndex].quote}
-                    <span className="absolute -bottom-10 -right-2 text-blue-500/20 text-6xl">"</span>
+                    <span className="absolute -bottom-10 -right-2 text-teal-700/20 text-6xl">"</span>
                   </blockquote>
 
                   <div>
                     <div className="font-semibold">{testimonials[currentIndex].name}</div>
-                    <div className="text-zinc-400 text-sm">
+                    <div className="text-[#718A84] text-sm">
                       {testimonials[currentIndex].role}, {testimonials[currentIndex].company}
                     </div>
                   </div>
@@ -151,7 +151,7 @@ export default function TestimonialsSection() {
                 setAutoplay(false)
                 setCurrentIndex(index)
               }}
-              className={`w-3 h-3 rounded-full mx-1 ${index === currentIndex ? "bg-blue-500" : "bg-zinc-700"}`}
+              className={`w-3 h-3 rounded-full mx-1 ${index === currentIndex ? "bg-[#0F766E]" : "bg-[#DCEAE6]"}`}
             />
           ))}
         </div>

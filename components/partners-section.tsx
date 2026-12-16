@@ -12,10 +12,10 @@ export default function PartnersSection() {
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="inline-flex items-center gap-2 bg-blue-500/10 rounded-full px-4 py-1 mb-6"
+          className="inline-flex items-center gap-2 bg-teal-700/5 rounded-full px-4 py-1 mb-6"
         >
-          <Smartphone className="w-4 h-4 text-blue-500" />
-          <span className="text-blue-500 text-sm font-medium">Android App</span>
+          <Smartphone className="w-4 h-4 text-[#0F766E]" />
+          <span className="text-[#0F766E] text-sm font-medium">Android App</span>
         </motion.div>
 
         <motion.h2
@@ -29,7 +29,7 @@ export default function PartnersSection() {
         </motion.h2>
 
         <motion.p
-          className="text-zinc-400 max-w-2xl mx-auto"
+          className="text-[#718A84] max-w-2xl mx-auto"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -42,24 +42,24 @@ export default function PartnersSection() {
       <div className="max-w-3xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
         {/* Play Store Coming Soon */}
         <motion.div
-          className="bg-zinc-900 border border-zinc-800 rounded-xl p-8 flex flex-col items-center justify-center"
+          className="bg-white border border-[#DCEAE6] rounded-xl p-8 flex flex-col items-center justify-center"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.4 }}
           whileHover={{
             y: -5,
-            boxShadow: "0 10px 30px -10px rgba(76, 125, 255, 0.2)",
-            borderColor: "rgba(76, 125, 255, 0.3)",
+            boxShadow: "0 10px 30px -10px rgba(15, 118, 110, 0.18)",
+            borderColor: "rgba(15, 118, 110, 0.3)",
           }}
         >
-          <div className="w-20 h-20 rounded-full bg-zinc-800 flex items-center justify-center mb-6">
-            <PlayStore className="w-10 h-10 text-blue-500" />
+          <div className="w-20 h-20 rounded-full bg-[#E6F4F1] flex items-center justify-center mb-6">
+            <PlayStore className="w-10 h-10 text-[#0F766E]" />
           </div>
           <h3 className="text-xl font-semibold mb-2">Google Play Store</h3>
-          <p className="text-zinc-400 text-center mb-6">Coming soon to the Google Play Store</p>
+          <p className="text-[#718A84] text-center mb-6">Coming soon to the Google Play Store</p>
           <button
-            className="bg-zinc-800 text-zinc-300 px-6 py-3 rounded-full flex items-center gap-2 opacity-70 cursor-not-allowed"
+            className="bg-[#E6F4F1] text-[#536F6A] px-6 py-3 rounded-full flex items-center gap-2 opacity-70 cursor-not-allowed"
             disabled
           >
             <PlayStore className="w-5 h-5" />
@@ -69,27 +69,27 @@ export default function PartnersSection() {
 
         {/* Direct APK Download */}
         <motion.div
-          className="bg-zinc-900 border border-zinc-800 rounded-xl p-8 flex flex-col items-center justify-center"
+          className="bg-white border border-[#DCEAE6] rounded-xl p-8 flex flex-col items-center justify-center"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5, delay: 0.5 }}
           whileHover={{
             y: -5,
-            boxShadow: "0 10px 30px -10px rgba(76, 125, 255, 0.2)",
-            borderColor: "rgba(76, 125, 255, 0.3)",
+            boxShadow: "0 10px 30px -10px rgba(15, 118, 110, 0.18)",
+            borderColor: "rgba(15, 118, 110, 0.3)",
           }}
         >
-          <div className="w-20 h-20 rounded-full bg-zinc-800 flex items-center justify-center mb-6">
-            <Download className="w-10 h-10 text-blue-500" />
+          <div className="w-20 h-20 rounded-full bg-[#E6F4F1] flex items-center justify-center mb-6">
+            <Download className="w-10 h-10 text-[#0F766E]" />
           </div>
           <h3 className="text-xl font-semibold mb-2">Direct Download</h3>
-          <p className="text-zinc-400 text-center mb-6">Download the APK file directly to your device</p>
+          <p className="text-[#718A84] text-center mb-6">Download the APK file directly to your device</p>
           <motion.a
             href="https://drive.google.com/file/d/10YwZ4Q7oJPExSFB1MFLBcEWEPHfTMgXl/view?usp=sharing"
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-black font-medium px-6 py-3 rounded-full flex items-center gap-2"
+            className="bg-gradient-to-r from-[#0F766E] to-[#103A34] hover:from-[#0F766E] hover:to-[#103A34] text-white font-medium px-6 py-3 rounded-full flex items-center gap-2"
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
           >
@@ -106,11 +106,11 @@ export default function PartnersSection() {
         viewport={{ once: true }}
         transition={{ duration: 0.5, delay: 0.6 }}
       >
-        <p className="text-zinc-400 text-sm">
+        <p className="text-[#718A84] text-sm">
           Note: To install the APK directly, you'll need to enable "Install from Unknown Sources" in your Android
           settings.
           <br />
-          <a href="#" className="text-blue-500 hover:underline">
+          <a href="#" className="text-[#0F766E] hover:underline">
             Learn how to enable unknown sources
           </a>
         </p>

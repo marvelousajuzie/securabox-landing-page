@@ -1,113 +1,107 @@
 "use client"
 
-import { motion } from "framer-motion";
-import { Menu } from "lucide-react";
-import { useEffect, useState } from "react";
-import NavDrawer from "./navbar-drawer";
+import { motion } from "framer-motion"
+import { Menu, ShieldCheck } from "lucide-react"
+import { useEffect, useState } from "react"
+import NavDrawer from "./navbar-drawer"
 
-import Image from "next/image";
+const downloadUrl = "https://drive.google.com/file/d/10YwZ4Q7oJPExSFB1MFLBcEWEPHfTMgXl/view?usp=sharing"
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false)
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
 
   useEffect(() => {
-    const handleScroll = () => {
-      const isScrolled = window.scrollY > 10
-      if (isScrolled !== scrolled) {
-        setScrolled(isScrolled)
-      }
-    }
-
-    window.addEventListener("scroll", handleScroll)
+    const handleScroll = () => setScrolled(window.scrollY > 16)
+    handleScroll()
+    window.addEventListener("scroll", handleScroll, { passive: true })
     return () => window.removeEventListener("scroll", handleScroll)
-  }, [scrolled])
+  }, [])
 
   const scrollToSection = (id: string) => {
     setMobileMenuOpen(false)
-    const element = document.getElementById(id)
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" })
-    }
+    document.getElementById(id)?.scrollIntoView({ behavior: "smooth" })
   }
 
   return (
     <>
       <motion.nav
-        className={`fixed top-0 left-0 right-0 z-40 py-4 md:py-6 transition-all duration-300 ${
-          scrolled ? "bg-black/90 backdrop-blur-md shadow-lg shadow-blue-500/5" : "bg-transparent"
+        className={`fixed inset-x-0 top-0 z-40 border-b transition-all duration-300 ${
+          scrolled
+            ? "border-[#DCEAE6] bg-white/90 py-3 shadow-sm shadow-[#103A34]/5 backdrop-blur-xl"
+            : "border-transparent bg-white/65 py-4 backdrop-blur-md md:py-5"
         }`}
-        initial={{ opacity: 0, y: -20 }}
+        initial={{ opacity: 0, y: -12 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.5 }}
+        transition={{ duration: 0.45 }}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between">
-          <motion.div
-            className="flex items-center"
-            whileHover={{ scale: 1.05 }}
-            transition={{ type: "spring", stiffness: 400, damping: 10 }}
-          >
-            <Image src={"./logo.png"} height={200} width={200} className="h-24 w-auto hue-rotate-[74deg] saturate-150" alt="securabox" />
-            {/* <Logo size={40} className="text-blue-500" /> */}
-            <span className="ml-2 text-xl font-bold">SecuraBox</span>
-          </motion.div>
+        <div className="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+          <a href="#security" className="flex items-center gap-2.5" aria-label="SecuraBOX home">
+            <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[#E6F4F1] text-[#0F766E]">
+              <ShieldCheck className="h-6 w-6" strokeWidth={2.2} />
+            </span>
+            <span className="text-[1.2rem] font-bold tracking-[-0.04em] text-[#103A34]">SecuraBOX</span>
+          </a>
 
-          {/* Desktop Navigation */}
-          <div className="hidden md:flex items-center">
-            <div className="bg-zinc-900/80 rounded-full px-6 py-3 backdrop-blur-sm border border-zinc-800/30">
-              <ul className="flex space-x-6">
+          <div className="hidden items-center gap-8 md:flex">
+            <nav aria-label="Main navigation">
+              <ul className="flex items-center gap-7">
                 <NavItem label="Security" sectionId="security" onClick={scrollToSection} />
                 <NavItem label="Features" sectionId="features" onClick={scrollToSection} />
                 <NavItem label="Demo" sectionId="demo" onClick={scrollToSection} />
                 <NavItem label="Pricing" sectionId="pricing" onClick={scrollToSection} />
                 <NavItem label="FAQs" sectionId="faqs" onClick={scrollToSection} />
               </ul>
-            </div>
-          </div>
-
-          <div className="flex items-center space-x-4">
-            <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }} className="hidden md:block">
-              <motion.a
-                href="https://drive.google.com/file/d/10YwZ4Q7oJPExSFB1MFLBcEWEPHfTMgXl/view?usp=sharing"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-black bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 px-6 py-2 rounded-full transition-colors duration-300 font-medium"
-              >
-                Download APK
-              </motion.a>
-            </motion.div>
-
-            {/* Mobile Menu Button */}
-            <motion.button
-              className="md:hidden flex items-center justify-center w-10 h-10 rounded-full bg-zinc-900 border border-zinc-800 text-white shadow-lg shadow-black/20"
-              onClick={() => setMobileMenuOpen(true)}
-              whileTap={{ scale: 0.9 }}
+            </nav>
+            <a
+              href={downloadUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-xl bg-[#103A34] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#0F766E]"
             >
-              <Menu className="w-5 h-5 text-blue-500" />
-            </motion.button>
+              Get the app
+            </a>
           </div>
+
+          <button
+            type="button"
+            aria-label="Open navigation menu"
+            className="flex h-11 w-11 items-center justify-center rounded-xl border border-[#DCEAE6] bg-white text-[#0F766E] shadow-sm md:hidden"
+            onClick={() => setMobileMenuOpen(true)}
+          >
+            <Menu className="h-5 w-5" />
+          </button>
         </div>
       </motion.nav>
 
-      {/* Mobile Navigation Drawer */}
-      <NavDrawer isOpen={mobileMenuOpen} onClose={() => setMobileMenuOpen(false)} onNavigate={scrollToSection} />
+      <NavDrawer
+        isOpen={mobileMenuOpen}
+        onClose={() => setMobileMenuOpen(false)}
+        onNavigate={scrollToSection}
+      />
     </>
   )
 }
 
-function NavItem({ label, sectionId, onClick }: { label: string; sectionId: string; onClick: (id: string) => void }) {
+function NavItem({
+  label,
+  sectionId,
+  onClick,
+}: {
+  label: string
+  sectionId: string
+  onClick: (id: string) => void
+}) {
   return (
     <li>
       <motion.button
+        type="button"
         onClick={() => onClick(sectionId)}
-        className="text-gray-300 hover:text-blue-500 transition relative group"
-        whileHover={{ scale: 1.05 }}
-        transition={{ type: "spring", stiffness: 400, damping: 10 }}
+        className="text-sm font-medium text-[#536F6A] transition hover:text-[#0F766E]"
+        whileHover={{ y: -1 }}
       >
         {label}
-        <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-blue-500 group-hover:w-full transition-all duration-300"></span>
       </motion.button>
     </li>
   )
 }
-

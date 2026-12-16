@@ -204,10 +204,10 @@ export default function DemoSection() {
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
-          className="inline-flex items-center gap-2 bg-blue-500/10 rounded-full px-4 py-1 mb-6"
+          className="inline-flex items-center gap-2 bg-[#E6F4F1] rounded-full px-4 py-1 mb-6"
         >
-          <Play className="w-4 h-4 text-blue-500" />
-          <span className="text-blue-500 text-sm font-medium">See it in action</span>
+          <Play className="w-4 h-4 text-[#0F766E]" />
+          <span className="text-[#0F766E] text-sm font-medium">See it in action</span>
         </motion.div>
 
         <motion.h2
@@ -221,7 +221,7 @@ export default function DemoSection() {
         </motion.h2>
 
         <motion.p
-          className="text-zinc-400 max-w-2xl mx-auto"
+          className="text-[#718A84] max-w-2xl mx-auto"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -234,11 +234,11 @@ export default function DemoSection() {
       <div ref={containerRef} className="max-w-4xl mx-auto relative">
         {/* Video title */}
         <div className="mb-4">
-          <h3 className="text-xl font-semibold text-white">{videoTitle}</h3>
+          <h3 className="text-xl font-semibold text-[#103A34]">{videoTitle}</h3>
         </div>
 
         <motion.div
-          className="rounded-2xl overflow-hidden bg-zinc-900 border border-zinc-800 shadow-xl shadow-blue-500/5 relative aspect-video"
+          className="rounded-2xl overflow-hidden bg-[#103A34] border border-[#B6DCD5] shadow-xl shadow-[#103A34]/10 relative aspect-video"
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
@@ -247,12 +247,12 @@ export default function DemoSection() {
           {/* YouTube Player Container */}
           <div className="absolute inset-0 bg-black">
             {!isYouTubeApiReady && (
-              <div className="absolute inset-0 flex items-center justify-center bg-zinc-900">
+              <div className="absolute inset-0 flex items-center justify-center bg-[#103A34]">
                 <div className="text-center">
-                  <div className="w-24 h-24 mx-auto mb-4 rounded-full bg-blue-500/20 flex items-center justify-center">
-                    <Shield className="w-12 h-12 text-blue-500" />
+                  <div className="w-24 h-24 mx-auto mb-4 rounded-full bg-white/10 flex items-center justify-center">
+                    <Shield className="w-12 h-12 text-[#9ADBD2]" />
                   </div>
-                  <h3 className="text-xl font-semibold">Loading video...</h3>
+                  <h3 className="text-xl font-semibold text-white">Loading video...</h3>
                 </div>
               </div>
             )}
@@ -261,8 +261,8 @@ export default function DemoSection() {
 
           {/* Video Controls */}
           <div className="absolute bottom-0 left-0 right-0 p-4 bg-gradient-to-t from-black/80 to-transparent">
-            <div className="w-full h-1 bg-zinc-700 rounded-full mb-4 cursor-pointer" onClick={handleProgressClick}>
-              <div className="h-full bg-blue-500 rounded-full relative" style={{ width: `${progress}%` }}>
+            <div className="w-full h-1 bg-white/25 rounded-full mb-4 cursor-pointer" onClick={handleProgressClick}>
+              <div className="h-full bg-[#18B6A2] rounded-full relative" style={{ width: `${progress}%` }}>
                 <div className="absolute right-0 top-1/2 transform -translate-y-1/2 w-3 h-3 bg-white rounded-full"></div>
               </div>
             </div>
@@ -271,26 +271,26 @@ export default function DemoSection() {
               <div className="flex items-center space-x-4">
                 <button
                   onClick={togglePlay}
-                  className="w-10 h-10 rounded-full bg-blue-500 flex items-center justify-center text-black"
+                  className="w-10 h-10 rounded-full bg-[#18B6A2] flex items-center justify-center text-[#103A34]"
                 >
                   {isPlaying ? <Pause className="w-5 h-5" /> : <Play className="w-5 h-5" />}
                 </button>
 
                 <button
                   onClick={toggleMute}
-                  className="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center text-white"
+                  className="w-10 h-10 rounded-full bg-white/15 flex items-center justify-center text-white"
                 >
                   {isMuted ? <VolumeX className="w-5 h-5" /> : <Volume2 className="w-5 h-5" />}
                 </button>
 
-                <div className="text-sm text-zinc-300">
+                <div className="text-sm text-white/75">
                   {formatTime(currentTime)} / {formatTime(duration)}
                 </div>
               </div>
 
               <button
                 onClick={handleFullscreen}
-                className="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center text-white"
+                className="w-10 h-10 rounded-full bg-white/15 flex items-center justify-center text-white"
               >
                 <Maximize className="w-5 h-5" />
               </button>
@@ -315,15 +315,15 @@ export default function DemoSection() {
           ].map((feature, index) => (
             <motion.div
               key={index}
-              className="bg-zinc-900/50 border border-zinc-800 rounded-xl p-6"
+              className="bg-white border border-[#DCEAE6] rounded-2xl p-6 shadow-sm shadow-[#103A34]/5"
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.3, delay: 0.5 + index * 0.1 }}
-              whileHover={{ y: -5, borderColor: "rgba(76, 125, 255, 0.3)" }}
+              whileHover={{ y: -5, borderColor: "rgba(15, 118, 110, 0.35)" }}
             >
               <h3 className="text-lg font-semibold mb-2">{feature.title}</h3>
-              <p className="text-zinc-400 text-sm">{feature.description}</p>
+              <p className="text-[#718A84] text-sm">{feature.description}</p>
             </motion.div>
           ))}
         </div>

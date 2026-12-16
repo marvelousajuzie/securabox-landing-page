@@ -48,24 +48,24 @@ export default function NavDrawer({ isOpen, onClose, onNavigate }: NavDrawerProp
 
           {/* Drawer */}
           <motion.div
-            className="fixed inset-y-0 right-0 w-full max-w-sm bg-zinc-900 shadow-xl z-50 flex flex-col"
+            className="fixed inset-y-0 right-0 w-full max-w-sm bg-white shadow-xl z-50 flex flex-col"
             initial={{ x: "100%" }}
             animate={{ x: 0 }}
             exit={{ x: "100%" }}
             transition={{ type: "spring", damping: 30, stiffness: 300 }}
           >
             {/* Header */}
-            <div className="p-4 border-b border-zinc-800 flex items-center justify-between">
+            <div className="p-4 border-b border-[#DCEAE6] flex items-center justify-between">
               <div className="flex items-center">
-                <Logo size={32} className="text-blue-500" />
+                <Logo size={32} className="text-[#0F766E]" />
                 <span className="ml-2 text-xl font-bold">SecuraBox</span>
               </div>
               <motion.button
-                className="w-10 h-10 rounded-full bg-zinc-800 flex items-center justify-center"
+                className="w-10 h-10 rounded-full bg-[#E6F4F1] flex items-center justify-center"
                 onClick={onClose}
                 whileTap={{ scale: 0.9 }}
               >
-                <X className="w-5 h-5 text-blue-500" />
+                <X className="w-5 h-5 text-[#0F766E]" />
               </motion.button>
             </div>
 
@@ -75,7 +75,7 @@ export default function NavDrawer({ isOpen, onClose, onNavigate }: NavDrawerProp
                 {menuItems.map((item, index) => (
                   <motion.button
                     key={item.id}
-                    className="w-full p-4 text-left rounded-xl hover:bg-zinc-800/50 transition-colors group flex items-center justify-between"
+                    className="w-full p-4 text-left rounded-xl hover:bg-[#E6F4F1] transition-colors group flex items-center justify-between"
                     onClick={() => {
                       onNavigate(item.id)
                       onClose()
@@ -86,38 +86,33 @@ export default function NavDrawer({ isOpen, onClose, onNavigate }: NavDrawerProp
                     whileHover={{ x: 5 }}
                   >
                     <div>
-                      <div className="text-lg font-medium group-hover:text-blue-500 transition-colors">
+                      <div className="text-lg font-medium group-hover:text-[#0F766E] transition-colors">
                         {item.label}
                       </div>
-                      <div className="text-sm text-zinc-400 group-hover:text-zinc-300 transition-colors">
+                      <div className="text-sm text-[#718A84] group-hover:text-[#536F6A] transition-colors">
                         {item.description}
                       </div>
                     </div>
-                    <ChevronRight className="w-5 h-5 text-zinc-500 group-hover:text-blue-500 transition-colors" />
+                    <ChevronRight className="w-5 h-5 text-[#718A84] group-hover:text-[#0F766E] transition-colors" />
                   </motion.button>
                 ))}
               </div>
             </div>
 
             {/* Footer */}
-            <div className="p-6 border-t border-zinc-800">
-              <motion.button
-                className="w-full py-4 rounded-xl bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-black font-medium transition-colors flex items-center justify-center gap-2 group"
+            <div className="p-6 border-t border-[#DCEAE6]">
+              <motion.a
+                href="https://drive.google.com/file/d/10YwZ4Q7oJPExSFB1MFLBcEWEPHfTMgXl/view?usp=sharing"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-full py-4 rounded-xl bg-gradient-to-r from-[#0F766E] to-[#103A34] hover:from-[#0F766E] hover:to-[#103A34] text-white font-medium transition-colors flex items-center justify-center gap-2 group"
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
               >
-                <motion.a
-                  href="https://drive.google.com/file/d/10YwZ4Q7oJPExSFB1MFLBcEWEPHfTMgXl/view?usp=sharing"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  whileHover={{ scale: 1.05 }}
-                  whileTap={{ scale: 0.95 }}
-                >
-                  Download APK
-                </motion.a>
-              </motion.button>
+                Get SecuraBOX
+              </motion.a>
 
-              <div className="mt-6 text-center text-zinc-500 text-sm">
+              <div className="mt-6 text-center text-[#718A84] text-sm">
                 <p>© {new Date().getFullYear()} SecuraBox. All rights reserved.</p>
               </div>
             </div>

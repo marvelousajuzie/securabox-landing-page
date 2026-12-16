@@ -48,10 +48,10 @@ export default function ComingSoon() {
   }
 
   return (
-    <main className="min-h-screen bg-black text-white flex flex-col">
+    <main className="min-h-screen bg-[#F6F8FC] text-[#103A34] flex flex-col">
       <div className="container mx-auto px-4 py-8 flex-grow flex flex-col">
         <div className="mb-8">
-          <Link href="/" className="inline-flex items-center text-zinc-400 hover:text-blue-500 transition-colors">
+          <Link href="/" className="inline-flex items-center text-[#718A84] hover:text-[#0F766E] transition-colors">
             <ChevronLeft className="w-4 h-4 mr-2" />
             Back to home
           </Link>
@@ -70,7 +70,7 @@ export default function ComingSoon() {
             </motion.div>
 
             <motion.h1
-              className="text-4xl md:text-6xl font-bold mb-6 bg-clip-text text-transparent bg-gradient-to-r from-white via-zinc-100 to-zinc-300"
+              className="text-4xl md:text-6xl font-bold mb-6 bg-clip-text text-transparent bg-gradient-to-r from-[#103A34] via-[#536F6A] to-[#0F766E]"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.2 }}
@@ -79,7 +79,7 @@ export default function ComingSoon() {
             </motion.h1>
 
             <motion.p
-              className="text-xl text-zinc-400 mb-12 max-w-2xl mx-auto"
+              className="text-xl text-[#718A84] mb-12 max-w-2xl mx-auto"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.5, delay: 0.3 }}
@@ -107,23 +107,23 @@ export default function ComingSoon() {
               transition={{ duration: 0.5, delay: 0.5 }}
               className="max-w-md mx-auto"
             >
-              <div className="inline-flex items-center gap-2 bg-blue-500/10 rounded-full px-4 py-1 mb-6">
-                <Bell className="w-4 h-4 text-blue-500" />
-                <span className="text-blue-500 text-sm font-medium">Get Notified</span>
+              <div className="inline-flex items-center gap-2 bg-teal-700/5 rounded-full px-4 py-1 mb-6">
+                <Bell className="w-4 h-4 text-[#0F766E]" />
+                <span className="text-[#0F766E] text-sm font-medium">Get Notified</span>
               </div>
 
               <form onSubmit={handleSubmit} className="flex w-full relative">
                 <input
                   type="email"
                   placeholder="name@email.com"
-                  className="w-full px-6 py-4 rounded-full bg-gradient-to-r from-zinc-900 to-zinc-800 border border-zinc-700 text-white focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent shadow-lg shadow-zinc-900/50 transition-all duration-300"
+                  className="w-full px-6 py-4 rounded-full bg-gradient-to-r from-white to-[#E6F4F1] border border-[#B6DCD5] text-[#103A34] focus:outline-none focus:ring-2 focus:ring-[#0F766E] focus:border-transparent shadow-lg shadow-[#103A34]/10 transition-all duration-300"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                   required
                 />
                 <button
                   type="submit"
-                  className="absolute right-1 top-1 bottom-1 px-6 bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 text-black font-medium rounded-full transition-all duration-300 flex items-center gap-2 group"
+                  className="absolute right-1 top-1 bottom-1 px-6 bg-gradient-to-r from-[#0F766E] to-[#103A34] hover:from-[#0F766E] hover:to-[#103A34] text-white font-medium rounded-full transition-all duration-300 flex items-center gap-2 group"
                 >
                   Notify me
                   <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform duration-300" />
@@ -135,7 +135,7 @@ export default function ComingSoon() {
       </div>
 
       {/* Footer */}
-      <div className="border-t border-zinc-800 py-6 text-center text-zinc-500 text-sm">
+      <div className="border-t border-[#DCEAE6] py-6 text-center text-[#718A84] text-sm">
         <p>© {new Date().getFullYear()} SecuraBox. All rights reserved.</p>
       </div>
     </main>
@@ -144,9 +144,9 @@ export default function ComingSoon() {
 
 function CountdownItem({ value, label }: { value: number; label: string }) {
   return (
-    <div className="bg-zinc-900/80 border border-zinc-800 rounded-xl p-4 backdrop-blur-sm">
-      <div className="text-3xl md:text-4xl font-bold text-blue-500">{value.toString().padStart(2, "0")}</div>
-      <div className="text-zinc-400 text-sm">{label}</div>
+    <div className="bg-white/90 border border-[#DCEAE6] rounded-xl p-4 backdrop-blur-sm">
+      <div className="text-3xl md:text-4xl font-bold text-[#0F766E]">{value.toString().padStart(2, "0")}</div>
+      <div className="text-[#718A84] text-sm">{label}</div>
     </div>
   )
 }

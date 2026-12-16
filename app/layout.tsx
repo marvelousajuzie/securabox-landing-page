@@ -9,10 +9,10 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  title: "SecuraBox - Secure Your Digital Life",
+  title: "SecuraBOX — Your private digital vault",
   description:
-    "Store and manage passwords, social media, credentials, and personal information effortlessly in one place with AI-powered security.",
-    generator: 'v0.dev'
+    "Keep passwords, documents, cards, and private notes organized in one secure personal vault.",
+  generator: "v0.dev",
 }
 
 export default function RootLayout({

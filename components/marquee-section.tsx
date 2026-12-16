@@ -32,7 +32,7 @@ export default function MarqueeSection() {
   return (
     <section
       ref={containerRef}
-      className="py-10 overflow-hidden bg-gradient-to-r from-black via-zinc-900/30 to-black border-t border-b border-zinc-800/50"
+      className="py-10 overflow-hidden bg-gradient-to-r from-[#EAF5F2] via-white to-[#F6F8FC] border-t border-b border-[#DCEAE6]"
     >
       <motion.div
         initial={{ opacity: 0 }}
@@ -89,15 +89,15 @@ export default function MarqueeSection() {
 function MarqueeItem({ icon, label }: { icon: React.ReactNode; label: string }) {
   return (
     <motion.div
-      className="inline-flex items-center gap-3 py-2 px-6 bg-gradient-to-br from-zinc-900 via-zinc-800/30 to-zinc-900 backdrop-blur-sm rounded-lg border border-zinc-800/50 hover:border-blue-500/30 hover:from-zinc-900 hover:to-zinc-900/80 transition-all duration-300 group"
+      className="inline-flex items-center gap-3 py-2 px-6 bg-gradient-to-br from-white via-[#E6F4F1] to-white backdrop-blur-sm rounded-lg border border-[#DCEAE6] hover:border-teal-700/20 hover:from-white hover:to-white/80 transition-all duration-300 group"
       whileHover={{
         y: -5,
         scale: 1.05,
         transition: { duration: 0.2 },
       }}
     >
-      <div className="text-blue-500 group-hover:text-blue-400 transition-colors duration-300">{icon}</div>
-      <span className="font-medium text-zinc-300 group-hover:text-white transition-colors duration-300">{label}</span>
+      <div className="text-[#0F766E] group-hover:text-[#0F766E] transition-colors duration-300">{icon}</div>
+      <span className="font-medium text-[#536F6A] group-hover:text-[#103A34] transition-colors duration-300">{label}</span>
     </motion.div>
   )
 }
