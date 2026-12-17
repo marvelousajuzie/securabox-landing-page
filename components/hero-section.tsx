@@ -1,6 +1,7 @@
 "use client"
 
 import { motion } from "framer-motion"
+import Logo from "./logo"
 import { ArrowRight, Check, CreditCard, FileText, Fingerprint, KeyRound, LockKeyhole, ShieldCheck } from "lucide-react"
 import MarqueeSection from "./marquee-section"
 
@@ -83,7 +84,7 @@ export default function HeroSection() {
             <div className="flex items-center justify-between border-b border-[#E7EFEC] pb-5">
               <div className="flex items-center gap-3">
                 <div className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#E6F4F1] text-[#0F766E]">
-                  <ShieldCheck className="h-6 w-6" />
+                  <Logo size={32} />
                 </div>
                 <div>
                   <p className="font-bold tracking-tight text-[#103A34]">SecuraBOX</p>

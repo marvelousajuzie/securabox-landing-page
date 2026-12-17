@@ -1,9 +1,10 @@
 "use client"
 
 import { motion } from "framer-motion"
-import { Menu, ShieldCheck } from "lucide-react"
+import { Menu } from "lucide-react"
 import { useEffect, useState } from "react"
 import NavDrawer from "./navbar-drawer"
+import Logo from "./logo"
 
 const downloadUrl = "https://drive.google.com/file/d/10YwZ4Q7oJPExSFB1MFLBcEWEPHfTMgXl/view?usp=sharing"
 
@@ -38,7 +39,7 @@ export default function Navbar() {
         <div className="mx-auto flex max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
           <a href="#security" className="flex items-center gap-2.5" aria-label="SecuraBOX home">
             <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[#E6F4F1] text-[#0F766E]">
-              <ShieldCheck className="h-6 w-6" strokeWidth={2.2} />
+              <Logo size={30} />
             </span>
             <span className="text-[1.2rem] font-bold tracking-[-0.04em] text-[#103A34]">SecuraBOX</span>
           </a>

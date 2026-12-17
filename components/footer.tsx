@@ -3,8 +3,9 @@
 import type React from "react"
 
 import { motion } from "framer-motion"
-import { Github, Instagram, Linkedin, ShieldCheck, Twitter } from "lucide-react"
+import { Github, Instagram, Linkedin, Twitter } from "lucide-react"
 import Link from "next/link"
+import Logo from "./logo"
 
 export default function Footer() {
   return (
@@ -19,7 +20,7 @@ export default function Footer() {
         >
           <div className="flex items-center gap-2.5 mb-4">
             <span className="flex h-10 w-10 items-center justify-center rounded-2xl bg-[#E6F4F1] text-[#0F766E]">
-              <ShieldCheck className="h-6 w-6" />
+              <Logo size={30} />
             </span>
             <span className="text-xl font-bold tracking-tight text-[#103A34]">SecuraBOX</span>
           </div>

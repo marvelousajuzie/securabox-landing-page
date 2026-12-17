@@ -25,3 +25,21 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local environment files and secret-bearing deployment configuration
+.env*
+.env
+.env.*
+*.env
+*.env.*
+billing.*.json
+
+# Shareable configuration templates (must contain placeholders only)
+!.env.example
+!.env.*.example
+!*.env.example
+!billing.example.json
+
+# Local Python virtual environments
+.venv/
+venv/
