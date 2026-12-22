@@ -4,8 +4,16 @@ import { useState, useEffect } from "react"
 import { motion, AnimatePresence } from "framer-motion"
 import { ChevronLeft, ChevronRight, Star, Quote } from "lucide-react"
 
+type Testimonial = {
+  name: string
+  role: string
+  company?: string
+  quote: string
+  rating: number
+}
+
 export default function TestimonialsSection() {
-  const testimonials = [
+  const testimonials: Testimonial[] = [
     {
       name: "Sophia Martin",
       role: "Flutter Developer",
@@ -134,7 +142,8 @@ export default function TestimonialsSection() {
                   <div>
                     <div className="font-semibold">{testimonials[currentIndex].name}</div>
                     <div className="text-[#718A84] text-sm">
-                      {testimonials[currentIndex].role}, {testimonials[currentIndex].company}
+                      {testimonials[currentIndex].role}
+                      {testimonials[currentIndex].company && `, ${testimonials[currentIndex].company}`}
                     </div>
                   </div>
                 </div>

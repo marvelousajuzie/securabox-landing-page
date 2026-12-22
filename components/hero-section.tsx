@@ -2,10 +2,8 @@
 
 import { motion } from "framer-motion"
 import Logo from "./logo"
-import { ArrowRight, Check, CreditCard, FileText, Fingerprint, KeyRound, LockKeyhole, ShieldCheck } from "lucide-react"
+import { Check, CreditCard, FileText, Fingerprint, KeyRound, LockKeyhole, ShieldCheck } from "lucide-react"
 import MarqueeSection from "./marquee-section"
-
-const downloadUrl = "https://drive.google.com/file/d/10YwZ4Q7oJPExSFB1MFLBcEWEPHfTMgXl/view?usp=sharing"
 
 export default function HeroSection() {
   return (
@@ -38,17 +36,14 @@ export default function HeroSection() {
           </p>
 
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-            <motion.a
-              href={downloadUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group inline-flex min-h-14 items-center justify-center gap-3 rounded-2xl bg-[#103A34] px-7 text-base font-semibold text-white shadow-lg shadow-[#103A34]/15 transition hover:bg-[#0F766E]"
-              whileHover={{ y: -2 }}
-              whileTap={{ scale: 0.98 }}
+            <button
+              type="button"
+              disabled
+              aria-label="SecuraBOX app coming soon"
+              className="inline-flex min-h-14 cursor-not-allowed items-center justify-center rounded-2xl bg-[#103A34] px-7 text-base font-semibold text-white shadow-lg shadow-[#103A34]/15"
             >
-              Get SecuraBOX
-              <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-            </motion.a>
+              Coming soon
+            </button>
             <a
               href="#features"
               className="inline-flex min-h-14 items-center justify-center gap-2 rounded-2xl border border-[#B6DCD5] bg-white/75 px-7 text-base font-semibold text-[#103A34] transition hover:border-[#0F766E] hover:bg-white"

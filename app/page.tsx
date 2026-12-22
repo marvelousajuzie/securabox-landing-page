@@ -7,7 +7,7 @@ import DemoSection from "@/components/demo-section"
 import ExperienceSection from "@/components/experience-section"
 import TestimonialsSection from "@/components/testimonials-section"
 import PricingSection from "@/components/pricing-section"
-import PartnersSection from "@/components/partners-section"
+import BiometricsSection from "@/components/biometrics-section"
 import FaqSection from "@/components/faq-section"
 import Footer from "@/components/footer"
 
@@ -24,7 +24,7 @@ export default function Home() {
         <ExperienceSection />
         <TestimonialsSection />
         <PricingSection />
-        <PartnersSection />
+        <BiometricsSection />
         <FaqSection />
         <Footer />
       </div>

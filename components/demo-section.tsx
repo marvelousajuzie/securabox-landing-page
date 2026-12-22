@@ -27,7 +27,7 @@ export default function DemoSection() {
   const playerRef = useRef<any>(null)
   const playerContainerRef = useRef<HTMLDivElement>(null)
   const containerRef = useRef<HTMLDivElement>(null)
-  const progressIntervalRef = useRef<number | null>(null)
+  const progressIntervalRef = useRef<ReturnType<typeof setInterval> | null>(null)
 
   const isInView = useInView(containerRef, { once: false, amount: 0.3 })
 

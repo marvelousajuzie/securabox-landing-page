@@ -24,12 +24,17 @@ export default function FaqSection() {
     {
       question: "Is there a free version available?",
       answer:
-        "Yes, SecuraBox offers a free tier that includes basic password management and encryption features. Premium plans provide additional features like advanced AI security, unlimited secure storage, and priority support.",
+        "Yes. Social Media stays free forever. Other collections include a seven-day trial starting at your first account verification, with no card required and no automatic charge. Premium Security is USD 5/month, with local store pricing. Subscribing starts monthly billing immediately, even during the trial. If access expires, your paid collections lock but your saved data is not deleted.",
     },
     {
-      question: "How can I recover my account if I forget my master password?",
+      question: "Can I unlock SecuraBOX with my face or fingerprint?",
       answer:
-        "SecuraBox provides account recovery options including biometric authentication and secure recovery keys. We recommend setting up these recovery methods during account creation to ensure you never lose access to your data.",
+        "Yes, on supported devices. Set up your phone’s eligible face or fingerprint method, then enable access in SecuraBOX under Settings → Biometrics. Your phone performs verification; SecuraBOX does not capture or store biometric data. You can disable this optional feature at any time on that device.",
+    },
+    {
+      question: "What if I cannot use biometrics or forget my vault passphrase?",
+      answer:
+        "You can unlock with your vault passphrase or recovery key when biometrics is unavailable. If you forget your vault passphrase, your recovery key lets you set a new one. Keep that key somewhere safe: resetting your account password alone cannot unlock your vault, and losing all unlock methods means its contents cannot be recovered.",
     },
   ]
 

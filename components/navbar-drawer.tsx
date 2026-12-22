@@ -29,7 +29,8 @@ export default function NavDrawer({ isOpen, onClose, onNavigate }: NavDrawerProp
     { label: "Security", id: "security", description: "Advanced encryption & protection" },
     { label: "Features", id: "features", description: "Powerful tools for digital safety" },
     { label: "Demo", id: "demo", description: "See SecuraBox in action" },
-    { label: "Pricing", id: "pricing", description: "Plans for every security need" },
+    { label: "Pricing", id: "pricing", description: "Free Social Media and monthly Premium" },
+    { label: "Biometrics", id: "biometrics", description: "Face and fingerprint access" },
     { label: "FAQs", id: "faqs", description: "Common questions answered" },
   ]
 
@@ -101,16 +102,14 @@ export default function NavDrawer({ isOpen, onClose, onNavigate }: NavDrawerProp
 
             {/* Footer */}
             <div className="p-6 border-t border-[#DCEAE6]">
-              <motion.a
-                href="https://drive.google.com/file/d/10YwZ4Q7oJPExSFB1MFLBcEWEPHfTMgXl/view?usp=sharing"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full py-4 rounded-xl bg-gradient-to-r from-[#0F766E] to-[#103A34] hover:from-[#0F766E] hover:to-[#103A34] text-white font-medium transition-colors flex items-center justify-center gap-2 group"
-                whileHover={{ scale: 1.02 }}
-                whileTap={{ scale: 0.98 }}
+              <button
+                type="button"
+                disabled
+                aria-label="SecuraBOX app coming soon"
+                className="flex w-full cursor-not-allowed items-center justify-center rounded-xl bg-gradient-to-r from-[#0F766E] to-[#103A34] py-4 font-medium text-white"
               >
-                Get SecuraBOX
-              </motion.a>
+                Coming soon
+              </button>
 
               <div className="mt-6 text-center text-[#718A84] text-sm">
                 <p>© {new Date().getFullYear()} SecuraBox. All rights reserved.</p>
