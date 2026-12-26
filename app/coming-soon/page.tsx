@@ -137,6 +137,11 @@ export default function ComingSoon() {
       {/* Footer */}
       <div className="border-t border-[#DCEAE6] py-6 text-center text-[#718A84] text-sm">
         <p>© {new Date().getFullYear()} SecuraBox. All rights reserved.</p>
+        <nav aria-label="Legal" className="mt-3 flex flex-wrap justify-center gap-5">
+          <Link href="/privacy" className="text-[#0F766E] hover:underline">Privacy Policy</Link>
+          <Link href="/terms" className="text-[#0F766E] hover:underline">Terms of Use</Link>
+          <Link href="/delete-account" className="text-[#0F766E] hover:underline">Delete account</Link>
+        </nav>
       </div>
     </main>
   )

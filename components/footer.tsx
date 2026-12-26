@@ -62,9 +62,10 @@ export default function Footer() {
             <FooterLink href="/coming-soon" label="About" />
             <FooterLink href="/coming-soon" label="Blog" />
             <FooterLink href="/coming-soon" label="Careers" />
-            <FooterLink href="/coming-soon" label="Contact" />
-            <FooterLink href="/coming-soon" label="Privacy Policy" />
-            <FooterLink href="/coming-soon" label="Terms of Service" />
+            <FooterLink href="mailto:zellop58@gmail.com" label="Contact" />
+            <FooterLink href="/privacy" label="Privacy Policy" />
+            <FooterLink href="/terms" label="Terms of Use" />
+            <FooterLink href="/delete-account" label="Delete account" />
           </ul>
         </motion.div>
       </div>
