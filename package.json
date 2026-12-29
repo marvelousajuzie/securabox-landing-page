@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "test:admin": "node --test tests/admin-routing.test.mjs"
   },
   "dependencies": {
     "@emotion/is-prop-valid": "latest",

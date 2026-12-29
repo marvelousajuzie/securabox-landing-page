@@ -1,4 +1,5 @@
 import { PHASE_DEVELOPMENT_SERVER } from "next/constants.js"
+import { adminHeaders, adminRewrites } from './lib/admin-routing.mjs'
 
 let userConfig = undefined
 try {
@@ -26,6 +27,17 @@ const nextConfig = {
 }
 
 mergeConfig(nextConfig, userConfig)
+
+const existingRewrites = nextConfig.rewrites
+nextConfig.rewrites = async () => {
+  const existing = existingRewrites ? await existingRewrites() : []
+  if (Array.isArray(existing)) {
+    return { beforeFiles: adminRewrites(), afterFiles: existing, fallback: [] }
+  }
+  return { ...existing, beforeFiles: [...adminRewrites(), ...(existing.beforeFiles || [])] }
+}
+const existingHeaders = nextConfig.headers
+nextConfig.headers = async () => [...(existingHeaders ? await existingHeaders() : []), ...adminHeaders()]
 
 function mergeConfig(nextConfig, userConfig) {
   if (!userConfig) {
