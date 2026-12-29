@@ -9,10 +9,38 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://securabox.vercel.app"),
+  applicationName: "SecuraBOX",
   title: "SecuraBOX — Your private digital vault",
   description:
     "Keep passwords, documents, cards, and private notes organized in one secure personal vault.",
-  generator: "v0.dev",
+  icons: {
+    icon: { url: "/securabox-symbol.png", type: "image/png" },
+    shortcut: "/securabox-symbol.png",
+    apple: "/securabox-symbol.png",
+  },
+  openGraph: {
+    type: "website",
+    siteName: "SecuraBOX",
+    title: "SecuraBOX — Your private digital vault",
+    description:
+      "Keep passwords, documents, cards, and private notes organized in one secure personal vault.",
+    images: [
+      {
+        url: "/securabox-symbol.png",
+        width: 341,
+        height: 388,
+        alt: "SecuraBOX logo",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary",
+    title: "SecuraBOX — Your private digital vault",
+    description:
+      "Keep passwords, documents, cards, and private notes organized in one secure personal vault.",
+    images: [{ url: "/securabox-symbol.png", alt: "SecuraBOX logo" }],
+  },
 }
 
 export default function RootLayout({
@@ -26,7 +54,3 @@ export default function RootLayout({
     </html>
   )
 }
-
-
-
-import './globals.css'
